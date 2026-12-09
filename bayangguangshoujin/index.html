@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄色爿_黄色爿生活美学_黄色爿自然色系品牌</title>
+<meta name="description" content="黄色爿是专注黄色系自然生活美学的原创品牌，提供黄色爿服饰、家居、文创与节气色彩系列，讲述黄色爿色彩故事与日常搭配灵感。">
+<meta name="keywords" content="黄色爿,黄色爿品牌,黄色爿生活美学,黄色系,自然色系">
+<meta name="author" content="黄色爿品牌">
+<meta name="theme-color" content="#e8b130">
+<link rel="canonical" href="https://www.huangsepan.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="黄色爿_黄色爿生活美学_黄色爿自然色系品牌">
+<meta property="og:description" content="黄色爿是专注黄色系自然生活美学的原创品牌，提供黄色爿服饰、家居、文创与节气色彩系列。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=70">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "黄色爿",
+  "alternateName": "黄色爿生活美学",
+  "url": "https://www.huangsepan.com/",
+  "logo": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=300&q=70",
+  "description": "黄色爿是专注黄色系自然生活美学的原创品牌，涵盖服饰、家居与文创产品。",
+  "slogan": "把阳光收进日常",
+  "foundingDate": "2018",
+  "areaServed": "中国",
+  "sameAs": ["https://www.huangsepan.com/about"]
+}
+</script>
+<style>
+:root{
+  --main:#e8b130;
+  --main-deep:#b8860b;
+  --main-soft:#fdf3d7;
+  --accent:#3d6b5a;
+  --accent-soft:#e6efe9;
+  --ink:#2b2a26;
+  --ink-2:#57544c;
+  --line:#e5dcc6;
+  --bg:#fffcf5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(120,95,20,.10);
+  --shadow-hover:0 16px 40px rgba(120,95,20,.18);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:8px;top:-60px;background:var(--main);color:#2b2a26;padding:10px 18px;border-radius:0 0 10px 10px;z-index:200;transition:top .2s}
+.skip-link:focus{top:0}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,252,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1.2rem;min-height:66px}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.14em;
+  color:var(--main-deep);display:flex;align-items:center;gap:.45rem;flex-shrink:0;
+}
+.logo-dot{width:12px;height:12px;border-radius:50%;background:var(--main);display:inline-block;box-shadow:0 0 0 4px rgba(232,177,48,.22)}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .22s,color .22s;position:relative;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--main-soft);color:var(--main-deep)}
+.nav-links a.active{color:var(--main-deep);font-weight:700}
+.nav-links a.active::after{content:"";position:absolute;left:.8rem;right:.8rem;bottom:.24rem;height:3px;border-radius:3px;background:var(--main)}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.55rem .7rem;cursor:pointer;color:var(--ink);
+}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 82% -8%, rgba(232,177,48,.34), transparent 62%),
+    radial-gradient(760px 420px at 0% 100%, rgba(61,107,90,.16), transparent 66%),
+    var(--main-soft);
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.18em;
+  background:rgba(255,255,255,.7);border:1px solid rgba(184,134,11,.28);
+  color:var(--main-deep);padding:.36rem .9rem;border-radius:999px;margin-bottom:1.1rem;font-weight:600;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--main-deep)}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.15rem);letter-spacing:.01em;
+  color:#2b2a26;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--main-deep);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:rgba(232,177,48,.38);z-index:-1;border-radius:4px}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--main);color:#3a2c07;box-shadow:0 8px 22px rgba(232,177,48,.4)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#f0bd47;transform:translateY(-2px);box-shadow:0 12px 28px rgba(232,177,48,.5)}
+.btn-ghost{background:rgba(255,255,255,.6);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--main-deep);color:var(--main-deep);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem;padding-top:1.4rem;border-top:1px dashed rgba(184,134,11,.35)}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--main-deep);font-weight:800;line-height:1.2}
+.hero-stats span{font-size:.83rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-hover);aspect-ratio:4/3.4;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:var(--card);
+  border-radius:14px;padding:.85rem 1.05rem;box-shadow:var(--shadow);
+  font-size:.85rem;color:var(--ink-2);display:flex;align-items:center;gap:.6rem;max-width:78%;
+}
+.hero-badge b{color:var(--main-deep);display:block;font-size:1rem}
+.hero-badge .dot{width:34px;height:34px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;flex-shrink:0}
+
+/* ---------- Section shell ---------- */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-alt{background:linear-gradient(180deg,#fffdf8,#fdf7e8)}
+.section-head{max-width:44em;margin-bottom:clamp(1.6rem,3.5vw,2.6rem)}
+.kicker{
+  font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);
+  font-weight:700;margin-bottom:.55rem;display:flex;align-items:center;gap:.5rem;
+}
+.kicker::before{content:"";width:26px;height:2px;background:var(--main);border-radius:2px}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.15rem);font-weight:800}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* ---------- Story / about ---------- */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.story-media{position:relative}
+.story-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.story-media .tag{
+  position:absolute;top:16px;left:16px;background:rgba(255,255,255,.92);
+  padding:.4rem .9rem;border-radius:999px;font-size:.8rem;font-weight:700;color:var(--main-deep);
+  border:1px solid var(--line);
+}
+.story-body h2{margin-bottom:.8rem}
+.story-body p{color:var(--ink-2)}
+.story-points{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.8rem}
+.story-points li{display:flex;gap:.75rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.story-points b{color:var(--ink)}
+.check{
+  flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--main-soft);
+  color:var(--main-deep);display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:2px;
+}
+
+/* ---------- Product cards ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.87rem;cursor:pointer;font-family:inherit;
+  transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--main-deep);color:var(--main-deep)}
+.chip.active{background:var(--main);border-color:var(--main);color:#3a2c07;box-shadow:0 6px 16px rgba(232,177,48,.35)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .95rem}
+.search-box input{
+  border:0;outline:0;background:transparent;font-family:inherit;font-size:.9rem;color:var(--ink);width:11rem;padding:.3rem 0;
+}
+.search-box input::placeholder{color:#a8a294}
+.search-box button{
+  border:0;background:var(--accent);color:#fff;border-radius:999px;padding:.36rem .85rem;
+  font-size:.82rem;cursor:pointer;font-family:inherit;font-weight:700;
+}
+.search-box button:hover,.search-box button:focus-visible{background:#31574a}
+
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.6rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#e2c882}
+.card-media{position:relative;overflow:hidden;background:var(--main-soft)}
+.card-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:12px;left:12px;background:rgba(255,255,255,.92);color:var(--main-deep);
+  font-size:.74rem;font-weight:800;padding:.24rem .7rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.35rem}
+.card-body p{font-size:.88rem;color:var(--ink-2);margin:0 0 .9rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:#8a8474}
+.price{color:var(--main-deep);font-weight:800;font-size:.95rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.85rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fffdf8;border-radius:9px;
+  padding:.42rem .5rem;font-size:.8rem;font-family:inherit;cursor:pointer;color:var(--ink-2);
+  font-weight:700;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:.32rem;
+}
+.mini-btn:hover,.mini-btn:focus-visible{border-color:var(--main-deep);color:var(--main-deep);background:var(--main-soft)}
+.mini-btn.liked{background:#fdeaea;border-color:#e79c9c;color:#c0392b}
+.mini-btn.saved{background:var(--accent-soft);border-color:#9dc3b2;color:var(--accent)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:var(--main-soft);
+  border:1px dashed #e2c882;border-radius:var(--radius);padding:2.2rem 1rem;font-size:.95rem;
+}
+
+/* ---------- Color palette ---------- */
+.palette-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.swatch{
+  border-radius:var(--radius);padding:1.4rem 1.1rem;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end;
+  color:#3a2c07;border:1px solid rgba(0,0,0,.05);transition:transform .25s,box-shadow .25s;
+}
+.swatch:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.swatch b{font-size:1.02rem;display:block}
+.swatch span{font-size:.8rem;opacity:.8}
+.swatch .hex{font-family:ui-monospace,Menlo,monospace;font-size:.76rem;margin-top:.4rem;letter-spacing:.04em}
+
+/* ---------- Journal ---------- */
+.journal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/10;object-fit:cover}
+.article-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.article-body .date{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:.4rem}
+.article-body h3{font-size:1.04rem}
+.article-body p{font-size:.88rem;color:var(--ink-2);flex:1}
+.link-more{font-size:.85rem;font-weight:700;color:var(--main-deep);display:inline-flex;align-items:center;gap:.3rem}
+.link-more:hover{text-decoration:underline}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--main-soft)}
+.faq-q .ic{transition:transform .25s;color:var(--main-deep);font-weight:800;flex-shrink:0}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);padding:.15rem 0 1.1rem;margin:0}
+
+/* ---------- CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--accent),#2f5648);
+  color:#f4f7f3;border-radius:22px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 46px rgba(45,80,66,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#d9e7df;margin:0}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:170px;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:999px;padding:.72rem 1.1rem;font-family:inherit;font-size:.92rem;outline:none;
+}
+.cta-form input::placeholder{color:#c9dbd2}
+.cta-form input:focus{border-color:var(--main);box-shadow:0 0 0 3px rgba(232,177,48,.3)}
+.cta-form button{
+  border:0;background:var(--main);color:#3a2c07;font-weight:800;border-radius:999px;
+  padding:.72rem 1.4rem;font-family:inherit;cursor:pointer;transition:.2s;
+}
+.cta-form button:hover{background:#f3c252;transform:translateY(-1px)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#2b2a26;color:#cfcabf;padding:clamp(2.4rem,5vw,3.6rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.6rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{font-size:.95rem;color:#f3efe6;margin-bottom:.9rem;letter-spacing:.06em}
+.site-footer .logo{color:var(--main);margin-bottom:.7rem}
+.site-footer p{font-size:.87rem;color:#a9a397;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.87rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--main)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8f8a7e;
+}
+.footer-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.footer-tags span{border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:.18rem .68rem;font-size:.76rem;color:#b8b2a4}
+
+/* ---------- Toast / back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,18px);
+  background:#2b2a26;color:#fdf3d7;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:300;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#3a2c07;border:0;cursor:pointer;font-size:1.05rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(232,177,48,.4);opacity:0;pointer-events:none;transition:.28s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#f3c252;transform:translateY(-3px)}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  *{animation-duration:.001ms!important;transition-duration:.001ms!important}
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{max-width:560px}
+  .story-grid{grid-template-columns:1fr}
+  .product-grid{grid-template-columns:repeat(2,1fr)}
+  .journal-grid{grid-template-columns:repeat(2,1fr)}
+  .palette-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4%;gap:.15rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 14px 24px rgba(120,95,20,.1);
+    margin-left:0;
+  }
+  .nav-links.show{max-height:340px;padding:.6rem 4% 1rem}
+  .nav-links a{padding:.7rem .6rem;border-radius:8px}
+  .nav-links a.active::after{display:none}
+  .product-grid{grid-template-columns:1fr}
+  .journal-grid{grid-template-columns:1fr}
+  .palette-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+  .search-box input{width:100%}
+  .hero-badge{left:8px;bottom:12px;font-size:.78rem}
+}
+@media (max-width:420px){
+  .palette-grid{grid-template-columns:1fr}
+  .card-actions{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="黄色爿 品牌首页"><span class="logo-dot" aria-hidden="true"></span>黄色爿</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#story" class="active">品牌故事</a>
+      <a href="#products">产品系列</a>
+      <a href="#palette">色彩谱系</a>
+      <a href="#journal">爿记</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">黄 色 爿 · 自 然 色 系 生 活</span>
+        <h1 id="heroTitle">把阳光收进日常，<em>黄色爿</em>与你一起过日子</h1>
+        <p class="hero-lead">黄色爿是一个以黄色系为核心的自然生活美学品牌。我们从晨曦、熟杏、麦浪与旧木中取色，把温暖的黄色爿色调做进衣物、器物与家居里，让每一次抬眼都有光。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览黄色爿系列 →</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8</strong><span>年色彩积累</span></div>
+          <div><strong>36</strong><span>款黄色爿主色</span></div>
+          <div><strong>120+</strong><span>城市用户日常</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="黄色爿品牌主视觉：暖阳下的明黄色花丛与自然光影" width="900" height="760" fetchpriority="high">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true">爿</span>
+          <div><b>本季主题：熟杏黄</b>取自初夏果皮的柔和暖调，适合通勤与居家。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="wrap story-grid reveal">
+      <div class="story-media">
+        <img src="https://images.unsplash.com/photo-1508615039623-a25605d2b022?auto=format&fit=crop&w=900&q=70" alt="黄色爿工作室里的染色布料与暖黄色自然光" width="900" height="640" loading="lazy">
+        <span class="tag">工作室 · 杭州</span>
+      </div>
+      <div class="story-body">
+        <p class="kicker">Brand Story</p>
+        <h2 id="storyTitle">黄色爿，从一个关于“黄色”的疑问开始</h2>
+        <p>2018 年，几位做染织与产品设计的朋友聚在一起，讨论一个朴素的问题：为什么日常里最好用的东西，很少是黄色的？黄色爿由此成立。我们花了一整年时间在江南的清晨和北方的麦田里取色，把那些明亮而克制的黄色爿记录下来，做成一份可以慢慢使用的色彩档案。</p>
+        <p>我们不希望黄色爿只是一个颜色名词，而是一种生活节奏：温暖、松弛、不喧哗。从面料到器物，从包装纸到门店灯光，黄色爿都坚持用可追溯的材料与低刺激工艺，让颜色长久地留在生活里，而不是只留在照片里。</p>
+        <ul class="story-points">
+          <li><span class="check" aria-hidden="true">✓</span><span><b>自主调色：</b>黄色爿所有主色由品牌染织团队独立调配，每年更新两季色卡。</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span><b>自然取材：</b>优先使用棉麻、藤竹与再生纤维，减少化学助剂残留。</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span><b>耐用优先：</b>黄色爿的产品以“用旧了也好看”为标准，做减法而非频繁换款。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section section-alt" id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Products</p>
+        <h2 id="productsTitle">黄色爿产品系列，把颜色穿在身上、放进家里</h2>
+        <p>黄色爿目前围绕衣着、居家、书写三条线展开。每个系列都从一个具体场景出发，用同一种黄色爿基调串联，减少搭配负担。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="filters" role="group" aria-label="产品分类筛选">
+          <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="wear" aria-pressed="false">衣着</button>
+          <button class="chip" data-filter="home" aria-pressed="false">居家</button>
+          <button class="chip" data-filter="write" aria-pressed="false">书写</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索黄色爿产品</label>
+          <input id="searchInput" type="search" placeholder="搜索黄色爿产品…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="card reveal" data-cat="wear" data-name="熟杏黄亚麻衬衫">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=700&q=65" alt="黄色爿熟杏黄亚麻长袖衬衫平铺展示" loading="lazy" width="700" height="525">
+            <span class="card-tag">衣着 · 新品</span>
+          </div>
+          <div class="card-body">
+            <h3>熟杏黄亚麻衬衫</h3>
+            <p>黄色爿本季主推，用 120 支水洗亚麻做成，袖口微宽，适合初秋叠穿。</p>
+            <div class="card-meta"><span class="price">¥ 429</span><span>中厚度</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">128</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="home" data-name="麦浪黄藤编收纳篮">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=65" alt="黄色爿麦浪黄藤编收纳篮放在原木桌上" loading="lazy" width="700" height="525">
+            <span class="card-tag">居家 · 常售</span>
+          </div>
+          <div class="card-body">
+            <h3>麦浪黄藤编收纳篮</h3>
+            <p>手工藤编，篮身做了黄色爿专属的浅麦色处理，收杂物也像摆件。</p>
+            <div class="card-meta"><span class="price">¥ 219</span><span>中号 32cm</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">96</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="write" data-name="晨光黄活页笔记本">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=700&q=65" alt="黄色爿晨光黄活页笔记本与钢笔特写" loading="lazy" width="700" height="525">
+            <span class="card-tag">书写 · 联名</span>
+          </div>
+          <div class="card-body">
+            <h3>晨光黄活页笔记本</h3>
+            <p>黄色爿与纸品工作室合作，80g 米色内页不洇墨，可自由调换内芯。</p>
+            <div class="card-meta"><span class="price">¥ 89</span><span>A5 · 120 页</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">214</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="wear" data-name="旧木黄针织开衫">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=700&q=65" alt="黄色爿旧木黄针织开衫衣架悬挂展示" loading="lazy" width="700" height="525">
+            <span class="card-tag">衣着 · 秋冬</span>
+          </div>
+          <div class="card-body">
+            <h3>旧木黄针织开衫</h3>
+            <p>偏灰调的黄色爿针织，领口圆顺不塌，适合办公室与周末两头跑。</p>
+            <div class="card-meta"><span class="price">¥ 359</span><span>羊毛混纺</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">173</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="home" data-name="蜜蜡黄陶瓷马克杯">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=65" alt="黄色爿蜜蜡黄陶瓷马克杯盛热茶近景" loading="lazy" width="700" height="525">
+            <span class="card-tag">居家 · 常售</span>
+          </div>
+          <div class="card-body">
+            <h3>蜜蜡黄陶瓷马克杯</h3>
+            <p>黄色爿经典器型，内壁施哑光釉，杯口经过打磨，入口顺滑不硌唇。</p>
+            <div class="card-meta"><span class="price">¥ 129</span><span>330ml</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">302</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="write" data-name="日光黄便签纸砖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=700&q=65" alt="黄色爿日光黄便签纸砖与桌面文具组合" loading="lazy" width="700" height="525">
+            <span class="card-tag">书写 · 桌面</span>
+          </div>
+          <div class="card-body">
+            <h3>日光黄便签纸砖</h3>
+            <p>600 张装，黄色爿特调低饱和大面积铺开不刺眼，方便写长段笔记。</p>
+            <div class="card-meta"><span class="price">¥ 45</span><span>四色可选</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">88</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的黄色爿产品，试试“衬衫”“收纳”或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- PALETTE -->
+  <section class="section" id="palette" aria-labelledby="paletteTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Color Archive</p>
+        <h2 id="paletteTitle">黄色爿色彩谱系：六种日常可用的黄</h2>
+        <p>黄色爿把黄分成“光”“果”“木”三组，方便在不同场景里选色。以下色值均为品牌实样参考，不同材质会有轻微差异。</p>
+      </div>
+      <div class="palette-grid reveal">
+        <div class="swatch" style="background:#f6d36b">
+          <b>晨光黄</b><span>最明亮的一支，适合小面积点缀</span>
+          <span class="hex">#F6D36B</span>
+        </div>
+        <div class="swatch" style="background:#e8b130">
+          <b>熟杏黄</b><span>黄色爿主色，温暖但不腻</span>
+          <span class="hex">#E8B130</span>
+        </div>
+        <div class="swatch" style="background:#d9a441">
+          <b>蜜蜡黄</b><span>偏橘调，器物与秋冬质地首选</span>
+          <span class="hex">#D9A441</span>
+        </div>
+        <div class="swatch" style="background:#c9b06a">
+          <b>麦浪黄</b><span>带灰的柔和黄，适合大面积铺陈</span>
+          <span class="hex">#C9B06A</span>
+        </div>
+        <div class="swatch" style="background:#b99a5b">
+          <b>旧木黄</b><span>低饱和的沉静黄，接近亚麻原色</span>
+          <span class="hex">#B99A5B</span>
+        </div>
+        <div class="swatch" style="background:#e6c96b">
+          <b>日光黄</b><span>纸品与屏幕友好的轻黄</span>
+          <span class="hex">#E6C96B</span>
+        </div>
+        <div class="swatch" style="background:#f3e2b3">
+          <b>薄雾黄</b><span>极浅打底，适合墙面与包装</span>
+          <span class="hex">#F3E2B3</span>
+        </div>
+        <div class="swatch" style="background:#a88a3f">
+          <b>琥珀黄</b><span>深色收边，用于压住整身黄调</span>
+          <span class="hex">#A88A3F</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section section-alt" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Journal</p>
+        <h2 id="journalTitle">黄色爿记：关于颜色与生活的记录</h2>
+        <p>我们持续记录黄色爿在产品、空间与日常中的用法，也收集使用者回信里的真实片断。</p>
+      </div>
+      <div class="journal-grid">
+        <article class="article reveal">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=700&q=65" alt="黄色爿主题客厅一角，黄色靠垫与原木家具" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <span class="date">2026-11-18 · 空间</span>
+            <h3>一面薄雾黄墙，怎样让客厅安静下来</h3>
+            <p>我们在杭州一间 68㎡ 的小家里试了黄色爿最浅的一支，把电视墙换成薄雾黄，白天几乎不反光，晚上开暖灯反而更显层次。</p>
+            <a class="link-more" href="#palette">看色卡详情 →</a>
+          </div>
+        </article>
+        <article class="article reveal">
+          <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=700&q=65" alt="黄色爿衣着搭配：黄色毛衣与自然色系长裤" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <span class="date">2026-10-30 · 搭配</span>
+            <h3>黄色爿穿衣法：上黄下灰，通勤不挑人</h3>
+            <p>很多人担心黄色爿显黑，其实关键在上身明度。我们用熟杏黄上衣配中灰长裤，把黄色爿控制在上半身三分之一，通勤也稳。</p>
+            <a class="link-more" href="#products">查看同款 →</a>
+          </div>
+        </article>
+        <article class="article reveal">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=65" alt="黄色爿纸品与书写工具的桌面记录场景" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <span class="date">2026-09-22 · 书写</span>
+            <h3>给黄色爿留一页：每日三行的小习惯</h3>
+            <p>黄色爿晨光笔记本的内页被设计成浅米色，写满一页不会觉得累。有读者用它记录每天的三行小事，一年下来正好一本。</p>
+            <a class="link-more" href="#faq">了解纸质 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">FAQ</p>
+        <h2 id="faqTitle">关于黄色爿，你可能想问的</h2>
+        <p>以下问题来自门店与社群的常见提问，我们保持更新，也欢迎补充。</p>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黄色爿的黄色会不会容易显旧？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>黄色爿在调色时特意压低了饱和度，并加入少量灰调，让颜色在长期使用后仍然协调。衣着类建议冷水轻柔洗涤，反面晾晒；器物类避免长时间暴晒即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黄色爿的产品在哪里可以买到？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前黄色爿以线上官方商店为主，同时在上海、杭州、成都设有三家小型体验空间，可现场看色卡与面料。具体地址可在页脚的门店信息中查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黄色爿支持定制颜色吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>批量企业礼赠与空间项目支持定制，起订量依材质不同。个人用户可先从现有黄色爿色卡中选色，我们会提供小样确认，确认后进入生产。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黄色爿的包装是否环保？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>黄色爿自 2023 年起全面改用无塑包装，外箱为可回收瓦楞纸，内衬使用纸浆模塑。包装上的黄色爿标识用水性油墨印刷，方便整体回收。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何获得黄色爿的年度色卡？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>黄色爿每年发布两季色卡，订阅品牌通讯即可收到电子版；纸质色卡随订单附赠，也可以在体验空间免费领取。色卡包含色值与材质建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section class="section" id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="ctaTitle">订阅黄色爿通讯，每季收到一封颜色来信</h2>
+          <p>包含新品预告、色卡更新与门店活动。每月不超过两封，可随时退订。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label class="sr-only" for="emailInput">输入邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="logo-dot" aria-hidden="true"></span>黄色爿</div>
+        <p>黄色爿是一个以黄色系为核心的自然生活美学品牌，用颜色连接衣物、器物与日常节奏。</p>
+        <div class="footer-tags">
+          <span>黄色爿</span><span>自然色系</span><span>生活美学</span><span>原创设计</span>
+        </div>
+      </div>
+      <div>
+        <h3>产品</h3>
+        <ul>
+          <li><a href="#products">黄色爿衣着系列</a></li>
+          <li><a href="#products">黄色爿居家系列</a></li>
+          <li><a href="#products">黄色爿书写系列</a></li>
+          <li><a href="#palette">黄色爿色彩谱系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#journal">黄色爿记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">订阅通讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>体验空间：杭州 · 上海 · 成都</li>
+          <li>合作邮箱：hi@huangsepan.com</li>
+          <li>客服时间：周一至周五 10:00–18:00</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2018–2026 黄色爿品牌 保留所有权利</span>
+      <span>内容更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* --- Mobile nav --- */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  if(menuBtn && navLinks){
+    menuBtn.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('show');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    navLinks.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        navLinks.classList.remove('show');
+        menuBtn.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* --- Toast --- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* --- Like / Save buttons --- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var cur = parseInt(n.textContent, 10) || 0;
+      n.textContent = liked ? cur + 1 : Math.max(0, cur - 1);
+      btn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏这件黄色爿产品' : '已取消收藏');
+    });
+  });
+
+  /* --- Product filter + search --- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var qOK = !q || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+  if(searchBtn) searchBtn.addEventListener('click', applyFilter);
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* --- FAQ accordion --- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* --- Subscribe form --- */
+  var subForm = document.getElementById('subscribeForm');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var input = document.getElementById('emailInput');
+      var val = (input.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if(!ok){
+        toast('请输入有效的邮箱地址');
+        input.focus();
+        return;
+      }
+      toast('订阅成功，黄色爿会尽快与你联系');
+      input.value = '';
+    });
+  }
+
+  /* --- Back to top --- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* --- Reveal on scroll --- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* --- Active nav on scroll --- */
+  var sections = ['story','products','palette','journal','faq','contact'];
+  var navA = document.querySelectorAll('.nav-links a');
+  function setActive(id){
+    navA.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+    });
+  }
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var cur = 'story';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) cur = id;
+    });
+    setActive(cur);
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
